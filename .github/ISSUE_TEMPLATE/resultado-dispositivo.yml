@@ -1,0 +1,31 @@
+# SPDX-License-Identifier: EUPL-1.2
+name: Resultado de un dispositivo / Device result
+description: Comparte qué gestos reconoce tu dispositivo o emulador. / Share which gestures your device or emulator recognises.
+title: "[Resultado] "
+labels: [resultado]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias. En la app, abre **Informe** y pulsa **Copiar JSON**; después pégalo abajo.
+        Thanks. In the app, open **Report**, tap **Copy JSON** and paste it below.
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo / Device
+      description: Marca y modelo, o qué emulador y con qué opciones. / Make and model, or which emulator and how it was started.
+      placeholder: "Pixel 8 · Android 16 / Emulador de Android Studio en un Mac con trackpad"
+    validations:
+      required: true
+  - type: textarea
+    id: informe
+    attributes:
+      label: Informe en JSON / JSON report
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: notas
+    attributes:
+      label: Notas / Notes
+      description: Algo que no se vea en el informe (cómo tocaste, si usaste lápiz, etc.). / Anything the report does not show.

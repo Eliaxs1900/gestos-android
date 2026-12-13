@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: EUPL-1.2
+     Primer plano del icono (108 × 108; lo visible es el círculo central de 66): dos toques con su
+     onda, unidos por la línea de un pellizco. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- La línea del pellizco entre los dos dedos -->
+    <path
+        android:pathData="M42,64 L66,44"
+        android:strokeWidth="3"
+        android:strokeColor="#B3FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Ondas -->
+    <path
+        android:pathData="M42,64 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"
+        android:strokeWidth="2.5"
+        android:strokeColor="#80FFFFFF"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M66,44 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"
+        android:strokeWidth="2.5"
+        android:strokeColor="#80FFFFFF"
+        android:fillColor="#00000000" />
+
+    <!-- Yemas -->
+    <path
+        android:pathData="M42,64 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M66,44 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"
+        android:fillColor="#FFFFFFFF" />
+</vector>

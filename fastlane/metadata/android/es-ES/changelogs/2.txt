@@ -1,0 +1,1 @@
+Primera versión libre: lista de 17 pruebas con su criterio y una demostración, «Ver los dedos», informe para compartir en texto o JSON, avisos cuando un gesto se queda cerca, y español e inglés.

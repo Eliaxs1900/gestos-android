@@ -1,0 +1,15 @@
+<p>Gestos comprueba qué gestos táctiles reconoce Android en una pantalla y cuántos dedos le llegan a la vez. Sirve para probar un móvil, una tableta o un emulador, y para comparar dos dispositivos.</p>
+
+<p><b>17 pruebas</b>, de un dedo y de varios: toque, doble toque, pulsación larga, arrastrar, deslizar rápido, zoom con un dedo, arrastrar y soltar, atrás desde el borde, pellizcar, girar con dos dedos, arrastrar con dos dedos, toques con dos y tres dedos, deslizar con tres dedos, dos fichas a la vez y cinco dedos a la vez.</p>
+
+<ul>
+<li>Cada prueba explica cómo se hace y cuándo se supera, con sus números, y lo enseña con dedos simulados.</li>
+<li>Se supera sola al reconocer el gesto. También se puede marcar «No funciona» u «Omitir», con el dedo o con el teclado.</li>
+<li>Si un gesto se queda cerca, dice qué faltó.</li>
+<li>«Ver los dedos»: los datos de cada dedo, el máximo a la vez y las muestras por segundo.</li>
+<li>Zona libre con todas las pruebas en una pantalla, para grabar dos dispositivos lado a lado.</li>
+<li>Informe para compartir como texto o en JSON.</li>
+<li>En español y en inglés.</li>
+</ul>
+
+<p>Sin permisos, sin red, sin anuncios y sin bibliotecas. Código libre con licencia EUPL v. 1.2.</p>

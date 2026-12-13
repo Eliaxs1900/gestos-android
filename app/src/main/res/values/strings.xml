@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: EUPL-1.2
+     English texts (the default). The Spanish ones are in values-es/strings.xml: keep both in step. -->
+<resources>
+    <string name="app_name" translatable="false">Gestos</string>
+    <string name="app_subtitle">Touch and multi-touch gesture tester</string>
+
+    <!-- Buttons and headers shared by several screens -->
+    <string name="language_toggle">Español</string>
+    <string name="reset">Reset</string>
+    <string name="reset_confirm">Reset every test to pending?</string>
+    <string name="cancel">Cancel</string>
+    <string name="back_to_list">‹ Tests</string>
+    <string name="report">Report</string>
+    <string name="free_play">Free play</string>
+    <string name="fingers_view">Show fingers</string>
+    <string name="start_tests">Start the tests</string>
+    <string name="continue_tests">Next pending test</string>
+    <string name="all_done">All tests have a result</string>
+
+    <!-- Which emulator this is, when the comparison launcher says so (extra "variante") -->
+    <string name="variant_modified">Modified emulator: with multi-touch</string>
+    <string name="variant_original">Google\'s original emulator</string>
+
+    <!-- Test list -->
+    <string name="category_one_finger">With one finger</string>
+    <string name="category_multi_finger">With several fingers</string>
+    <string name="category_one_finger_note">They also work when the screen only sends one finger, as in the original emulator.</string>
+    <string name="category_multi_finger_note">They only work if several fingers reach Android at the same time.</string>
+    <string name="summary">Passed %1$d of %2$d · not working %3$d · skipped %4$d</string>
+    <string name="summary_multi">With several fingers: %1$d of %2$d</string>
+    <string name="fingers_needed_one">1 finger</string>
+    <string name="fingers_needed_many">%d fingers</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_passed">Passed</string>
+    <string name="status_failed">Not working</string>
+    <string name="status_skipped">Skipped</string>
+    <string name="device_line">The screen reports: %1$s · most fingers seen at once: %2$d</string>
+    <string name="touch_none">no touchscreen</string>
+    <string name="touch_fake">emulated touch (mouse only)</string>
+    <string name="touch_single">one finger</string>
+    <string name="touch_multi">2 fingers</string>
+    <string name="touch_distinct">2 independent fingers</string>
+    <string name="touch_jazzhand">5 or more independent fingers</string>
+
+    <!-- One test -->
+    <string name="test_position">Test %1$d of %2$d</string>
+    <string name="how_to">How to do it</string>
+    <string name="mark_failed">Not working</string>
+    <string name="mark_skipped">Skip</string>
+    <string name="mark_pending">Undo</string>
+    <string name="next">Next ›</string>
+    <string name="finish">Done ›</string>
+    <string name="result_pending">Waiting for the gesture…</string>
+    <string name="result_passed">✓ Passed at %1$s: %2$s</string>
+    <string name="result_passed_plain">✓ Passed at %1$s</string>
+    <string name="result_failed">✗ Marked as not working at %1$s</string>
+    <string name="result_skipped">– Skipped at %1$s</string>
+    <string name="also_recognized">Also recognized: %s</string>
+    <string name="demo_caption">Demonstration with simulated fingers</string>
+
+    <!-- Free play (all gestures on one screen) -->
+    <string name="checklist_score">Done %1$d of %2$d · with several fingers %3$d of %4$d</string>
+    <string name="try_gestures">Try the gestures in the list in the area below</string>
+    <string name="status_line">Fingers: %1$d · max: %2$d · type: %3$s · cancelled: %4$d</string>
+    <string name="tool_finger">finger</string>
+    <string name="tool_mouse">mouse</string>
+    <string name="tool_stylus">stylus</string>
+    <string name="tool_eraser">eraser</string>
+    <string name="tool_other">other</string>
+    <string name="photo_caption">Drag, pinch or rotate it</string>
+    <string name="chips_heading">Drag and drop: move the chips with one or more fingers</string>
+    <string name="chip_apple">apple</string>
+    <string name="chip_orange">orange</string>
+    <string name="chip_pear">pear</string>
+    <string name="chip_grapes">grapes</string>
+    <string name="zone_tray">Tray</string>
+    <string name="zone_basket_a">Basket A</string>
+    <string name="zone_basket_b">Basket B</string>
+    <string name="edge_hint">Swipe in from the left or right edge</string>
+
+    <!-- Show fingers (pointer location) -->
+    <string name="fingers_header">Fingers %1$d/%2$d · %3$s</string>
+    <string name="fingers_rate">%1$d samples/s · %2$.1f per event</string>
+    <string name="fingers_empty">Put one or more fingers on the screen</string>
+    <string name="finger_row">#%1$d  x %2$4d  y %3$4d  v %4$5d dp/s  p %5$.2f  s %6$.2f  %7$s</string>
+
+    <!-- Messages of recognized gestures and their details -->
+    <string name="msg_tap">Tap</string>
+    <string name="msg_double_tap">Double tap: the photo goes back</string>
+    <string name="msg_long_press">Long press</string>
+    <string name="msg_drag">One-finger drag: %d dp</string>
+    <string name="msg_drag_n">%1$d-finger drag: %2$d dp</string>
+    <string name="msg_fling">Fling %1$s (%2$d dp/s)</string>
+    <string name="msg_swipe_n">%1$d-finger swipe %2$s</string>
+    <string name="msg_pinch_out">Pinch out ×%.2f</string>
+    <string name="msg_pinch_in">Pinch in ×%.2f</string>
+    <string name="msg_quick_scale">Double-tap and drag: zoom ×%.2f</string>
+    <string name="msg_rotate_cw">Two-finger rotate: %d° clockwise</string>
+    <string name="msg_rotate_ccw">Two-finger rotate: %d° counter-clockwise</string>
+    <string name="msg_tap_n">%d-finger tap</string>
+    <string name="msg_five">%d fingers at once</string>
+    <string name="msg_drop">Drag and drop: %1$s → %2$s</string>
+    <string name="msg_moving">Moving %s</string>
+    <string name="msg_moving_n">Moving %1$d chips at once: %2$s</string>
+    <string name="msg_back">Back from the%s edge (the app stays open)</string>
+    <string name="msg_back_progress">Back from the%1$s edge: %2$d %%</string>
+    <string name="msg_back_cancelled">Back cancelled: the finger went back</string>
+    <string name="edge_left"> left</string>
+    <string name="edge_right"> right</string>
+    <string name="msg_cancelled_one">Cancelled by the system (ACTION_CANCEL) with 1 finger</string>
+    <string name="msg_cancelled_many">Cancelled by the system (ACTION_CANCEL) with %d fingers</string>
+    <string name="dir_right">right</string>
+    <string name="dir_left">left</string>
+    <string name="dir_up">up</string>
+    <string name="dir_down">down</string>
+    <string name="selftest_start">Self-test with simulated touches…</string>
+    <string name="selftest_done">Self-test done: %1$d of %2$d (back from the edge: try it with a finger)</string>
+
+    <!-- The tests: name, short hint for the list and how to do it -->
+    <string name="g_tap">Tap</string>
+    <string name="g_tap_hint">Touch and lift</string>
+    <string name="g_tap_how">Touch the area once with one finger and lift it at once, without moving it.</string>
+    <string name="g_double_tap">Double tap</string>
+    <string name="g_double_tap_hint">Two quick taps</string>
+    <string name="g_double_tap_how">Tap twice quickly in the same place. The photo goes back to where it started.</string>
+    <string name="g_long_press">Long press</string>
+    <string name="g_long_press_hint">Touch and hold</string>
+    <string name="g_long_press_how">Touch the area and keep the finger still for about half a second.</string>
+    <string name="g_drag">Drag</string>
+    <string name="g_drag_hint">Move the photo slowly</string>
+    <string name="g_drag_how">Put one finger on the area, move it slowly and lift it when it stops.</string>
+    <string name="g_fling">Fling</string>
+    <string name="g_fling_hint">A fast swipe (600 dp/s or more)</string>
+    <string name="g_fling_how">Swipe one finger quickly and lift it while it is still moving.</string>
+    <string name="g_quick_scale">Double-tap and drag</string>
+    <string name="g_quick_scale_hint">One-finger zoom</string>
+    <string name="g_quick_scale_how">Tap once, touch again at once and, without lifting, drag down to zoom in or up to zoom out.</string>
+    <string name="g_drag_drop">Drag and drop</string>
+    <string name="g_drag_drop_hint">A chip into a basket</string>
+    <string name="g_drag_drop_how">Pick up a chip with one finger and drop it in another basket.</string>
+    <string name="g_back">Back from the edge</string>
+    <string name="g_back_hint">The system gesture; the app stays open</string>
+    <string name="g_back_how">Swipe in from the left or right edge of the screen. Android recognizes it, not the app; here the app sees it and stays open.</string>
+    <string name="g_pinch_out">Pinch out</string>
+    <string name="g_pinch_out_hint">Two fingers apart</string>
+    <string name="g_pinch_out_how">Put two fingers on the photo and spread them apart to enlarge it.</string>
+    <string name="g_pinch_in">Pinch in</string>
+    <string name="g_pinch_in_hint">Two fingers together</string>
+    <string name="g_pinch_in_how">Put two fingers on the photo and bring them together to shrink it.</string>
+    <string name="g_rotate">Two-finger rotate</string>
+    <string name="g_rotate_hint">12° or more</string>
+    <string name="g_rotate_how">Put two fingers on the photo and turn them like a dial.</string>
+    <string name="g_pan_2">Two-finger drag</string>
+    <string name="g_pan_2_hint">Like scrolling a map</string>
+    <string name="g_pan_2_how">Move two fingers together in the same direction.</string>
+    <string name="g_tap_2">Two-finger tap</string>
+    <string name="g_tap_2_hint">Two at once, without moving</string>
+    <string name="g_tap_2_how">Touch with two fingers at the same time and lift them at once.</string>
+    <string name="g_tap_3">Three-finger tap</string>
+    <string name="g_tap_3_hint">Three or more at once</string>
+    <string name="g_tap_3_how">Touch with three fingers (or more) at the same time and lift them at once.</string>
+    <string name="g_swipe_3">Three-finger swipe</string>
+    <string name="g_swipe_3_hint">Three or more together</string>
+    <string name="g_swipe_3_how">Move three fingers (or more) together in the same direction.</string>
+    <string name="g_drag_two">Two chips at once</string>
+    <string name="g_drag_two_hint">One chip per finger</string>
+    <string name="g_drag_two_how">Pick up two chips, one with each finger, and move them at the same time.</string>
+    <string name="g_five">Five fingers at once</string>
+    <string name="g_five_hint">Anywhere on the screen</string>
+    <string name="g_five_how">Put five fingers on the screen at the same time.</string>
+
+    <!-- Report -->
+    <string name="report_title">Report</string>
+    <string name="report_share">Share</string>
+    <string name="report_copy_json">Copy JSON</string>
+    <string name="report_copied">JSON copied</string>
+    <string name="report_saved">Also saved in %s</string>
+    <string name="report_header">Gestos %1$s report · %2$s</string>
+    <string name="report_device">Device: %1$s %2$s · Android %3$s (API %4$d)</string>
+    <string name="report_variant">Comparison: %s</string>
+    <string name="report_screen">Screen: %1$d×%2$d px · %3$d dpi · %4$d Hz</string>
+    <string name="report_touch">Touch: %s</string>
+    <string name="report_input">Touch input devices: %s</string>
+    <string name="report_fingers">Most fingers at once: %1$d · touch events: %2$s</string>
+    <string name="report_rate_unknown">not measured yet</string>
+    <string name="report_line_passed">✓ %1$s · %2$s · %3$s</string>
+    <string name="report_line_other">%1$s %2$s · %3$s</string>
+
+    <!-- Criterion of each test: when it passes (idea from Checkbox and ChromeOS Factory) -->
+    <string name="rule_label">Passes when</string>
+    <string name="g_tap_rule">Android confirms a single tap (onSingleTapConfirmed).</string>
+    <string name="g_double_tap_rule">Android reports a double tap and the finger lifts without dragging.</string>
+    <string name="g_long_press_rule">Android reports a long press (about 400 ms without moving).</string>
+    <string name="g_drag_rule">One finger moves 24 dp or more and lifts below 600 dp/s.</string>
+    <string name="g_fling_rule">One finger lifts while moving at 600 dp/s or more.</string>
+    <string name="g_quick_scale_rule">The zoom changes 6 % or more with a single finger.</string>
+    <string name="g_drag_drop_rule">A chip is dropped in a different basket.</string>
+    <string name="g_back_rule">Android delivers the back gesture from an edge to the app (Android 13 or later).</string>
+    <string name="g_pinch_out_rule">Two fingers enlarge the photo 6 % or more.</string>
+    <string name="g_pinch_in_rule">Two fingers shrink the photo 6 % or more.</string>
+    <string name="g_rotate_rule">The line between two fingers turns 12° or more.</string>
+    <string name="g_pan_2_rule">Two fingers move together 24 dp or more.</string>
+    <string name="g_tap_2_rule">Two fingers touch and lift within 600 ms without moving.</string>
+    <string name="g_tap_3_rule">Three or more fingers touch and lift within 600 ms without moving.</string>
+    <string name="g_swipe_3_rule">Three or more fingers move together 24 dp or more.</string>
+    <string name="g_drag_two_rule">Two fingers hold two chips at the same time.</string>
+    <string name="g_five_rule">Five fingers are on the screen at the same time.</string>
+
+    <!-- Expected results and hints -->
+    <string name="expected_original">Expected here: not working. This emulator turns the touch into a mouse, so only one finger arrives.</string>
+    <string name="multi_not_seen">So far no more than one finger has arrived at a time.</string>
+    <string name="keys_hint">Keys: Enter next · F not working · S skip</string>
+    <string name="near_pinch">Pinch too small: ×%.2f (it needs a 6 %% change)</string>
+    <string name="near_rotate">Turn too small: %d° (it needs 12°)</string>
+    <string name="near_tap_n">%1$d-finger tap too long: %2$d ms (600 ms at most)</string>
+    <string name="back_key">Back with a button or key: it is not the edge gesture</string>
+    <string name="events_log_on">Logging every touch event (tag GestosEventos)</string>
+    <string name="fingers_rate_short">%d samples/s</string>
+</resources>

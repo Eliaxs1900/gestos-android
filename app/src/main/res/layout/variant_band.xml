@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: EUPL-1.2
+     Qué emulador o dispositivo es, si lo dice quien abre la app (extra «variante»: «modificado»,
+     «original» u otro texto). Sin ese extra no se ve. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/variant"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:paddingTop="3dp"
+    android:paddingBottom="3dp"
+    android:textColor="#FFFFFFFF"
+    android:textSize="14sp"
+    android:textStyle="bold"
+    android:visibility="gone" />

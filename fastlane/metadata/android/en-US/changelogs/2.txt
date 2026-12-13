@@ -1,0 +1,1 @@
+First free release: 17 tests with their criteria and a demo, “Show fingers”, a report to share as text or JSON, hints when a gesture falls just short, and English and Spanish.

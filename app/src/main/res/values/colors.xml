@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: EUPL-1.2 -->
+<resources>
+    <color name="background">#FFFAFAFA</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="divider">#1F000000</color>
+    <color name="text_primary">#DE000000</color>
+    <color name="text_secondary">#8A000000</color>
+    <color name="accent">#FF1E88E5</color>
+    <color name="accent_dark">#FF0D47A1</color>
+    <color name="passed">#FF2E7D32</color>
+    <color name="failed">#FFC62828</color>
+    <color name="skipped">#FF757575</color>
+    <color name="variant_modified">#FF2E7D32</color>
+    <color name="variant_original">#FF616161</color>
+    <color name="variant_other">#FF1565C0</color>
+    <color name="launcher_background">#FF1565C0</color>
+</resources>

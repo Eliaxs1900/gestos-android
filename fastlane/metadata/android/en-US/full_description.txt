@@ -1,0 +1,15 @@
+<p>Gestos checks which touch gestures Android recognises on a screen and how many fingers reach it at once. Use it to test a phone, a tablet or an emulator, and to compare two devices.</p>
+
+<p><b>17 tests</b>, with one finger and with several: tap, double tap, long press, drag, fling, one-finger zoom, drag and drop, back from the edge, pinch, two-finger rotate, two-finger drag, two- and three-finger taps, three-finger swipe, two chips at once and five fingers at once.</p>
+
+<ul>
+<li>Each test explains how to do it and when it passes, with its numbers, and shows it with simulated fingers.</li>
+<li>It passes by itself when the gesture is recognised. You can also mark it “Not working” or “Skip”, by touch or keyboard.</li>
+<li>When a gesture falls just short, it tells you what was missing.</li>
+<li>“Show fingers”: each finger’s data, the most fingers at once and samples per second.</li>
+<li>Free play with every test on one screen, to record two devices side by side.</li>
+<li>A report to share as text or JSON.</li>
+<li>In English and Spanish.</li>
+</ul>
+
+<p>No permissions, no network, no ads and no libraries. Free software under the EUPL v. 1.2.</p>

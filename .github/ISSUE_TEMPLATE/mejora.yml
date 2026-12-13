@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: EUPL-1.2
+name: Mejora o prueba nueva / Improvement or new test
+description: Propón una mejora o un gesto nuevo. / Suggest an improvement or a new gesture.
+title: "[Mejora] "
+labels: [mejora]
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué propones / What do you suggest
+      description: Para un gesto nuevo, qué apps lo usan y cuándo debería superarse la prueba. / For a new gesture, which apps use it and when the test should pass.
+    validations:
+      required: true
+  - type: textarea
+    id: referencias
+    attributes:
+      label: Referencias (opcional) / References (optional)
+      description: Otros proyectos que lo hagan, con su enlace. / Other projects that do it, with a link.

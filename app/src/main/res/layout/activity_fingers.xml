@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: EUPL-1.2
+     Ver los dedos: la pantalla entera para tocar, con la franja de datos de cada dedo arriba y una
+     cruz por dedo, como «Ubicación del puntero» de las opciones de desarrollador. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <include layout="@layout/header" />
+
+    <include layout="@layout/variant_band" />
+
+    <io.github.eliaxs1900.gestos.FingerView
+        android:id="@+id/fingers"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>

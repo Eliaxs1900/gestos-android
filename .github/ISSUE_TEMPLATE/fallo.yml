@@ -1,0 +1,31 @@
+# SPDX-License-Identifier: EUPL-1.2
+name: Fallo / Bug
+description: Algo no funciona como debería. / Something does not work as it should.
+title: "[Fallo] "
+labels: [fallo]
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué pasa / What happens
+      description: Qué prueba o pantalla, qué hiciste y qué esperabas. / Which test or screen, what you did and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo y versión de Gestos / Device and Gestos version
+      placeholder: "Pixel 8 · Android 16 · Gestos 2.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: informe
+    attributes:
+      label: Informe en JSON (opcional) / JSON report (optional)
+      render: json
+  - type: textarea
+    id: logcat
+    attributes:
+      label: Logcat (opcional) / Logcat (optional)
+      description: "adb logcat -s Gestos:I"
+      render: text

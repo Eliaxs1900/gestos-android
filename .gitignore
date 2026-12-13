@@ -1,0 +1,15 @@
+# Gradle y Android Studio
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+# macOS
+.DS_Store
+# Claves de firma: nunca en el repositorio
+*.jks
+*.keystore
